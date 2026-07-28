@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zakariae Fanzi</title>
+    <script>
+      // GitHub Pages SPA fallback: rewrite the current path into a hash-encoded
+      // query and redirect to index.html so the React router can resolve it.
+      (function () {
+        var l = window.location;
+        var segments = 0; // set to 1 if deployed under /repo-name/, else 0
+        l.replace(
+          l.protocol + '//' + l.host + l.pathname.split('/').slice(0, 1 + segments).join('/') +
+          '/?redirect=' + encodeURIComponent(l.pathname.slice(1 + (segments ? l.pathname.split('/').slice(0, 1 + segments).join('/').length : 0)) + l.search + l.hash)
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
