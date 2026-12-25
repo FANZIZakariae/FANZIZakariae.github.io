@@ -1,20 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Zakariae Fanzi</title>
-    <script>
-      // GitHub Pages SPA fallback: rewrite the current path into a hash-encoded
-      // query and redirect to index.html so the React router can resolve it.
-      (function () {
-        var l = window.location;
-        var segments = 0; // set to 1 if deployed under /repo-name/, else 0
-        l.replace(
-          l.protocol + '//' + l.host + l.pathname.split('/').slice(0, 1 + segments).join('/') +
-          '/?redirect=' + encodeURIComponent(l.pathname.slice(1 + (segments ? l.pathname.split('/').slice(0, 1 + segments).join('/').length : 0)) + l.search + l.hash)
-        );
-      })();
-    </script>
-  </head>
-  <body></body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Zakariae Fanzi</title>
+<meta name="description" content="This page does not exist.">
+<meta name="author" content="Zakariae Fanzi">
+<link rel="canonical" href="https://fanzizakariae.github.io/404.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Page not found | Zakariae Fanzi">
+<meta property="og:description" content="This page does not exist.">
+<meta property="og:url" content="https://fanzizakariae.github.io/404.html">
+<meta property="og:image" content="https://fanzizakariae.github.io/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAFAFA">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/style.css?v=my3a232z">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="pill">
+  <a class="brand" href="/index.html"><i>Z</i>Zakariae Fanzi</a>
+  <nav aria-label="Main"><a href="/index.html#work">Projects</a><a href="/index.html#need">Services</a><a href="/index.html#method">Method</a><a href="/index.html#about">About</a><a href="/index.html#faq">Questions</a></nav>
+  <a class="btn dark small" href="/index.html#book">Book a call</a>
+</div></header>
+<main id="main">
+<article class="case"><div class="wrap"><h1>This page is not here.</h1><p class="lead">It may have moved when I rebuilt the site.</p><div class="acts"><a class="btn dark" href="/index.html">Go to the first page</a></div></div></article>
+</main>
+<footer class="foot"><div class="wrap">
+  <div><p class="brand"><i>Z</i>Zakariae Fanzi</p><p>Independent AI engineer.</p></div>
+  <div><h3>Projects</h3><a href="/work/facetocr/index.html">FacetOCR</a><a href="/work/multimodal-rag/index.html">Private Multimodal RAG</a><a href="/work/xguardlm/index.html">XGuardLM</a><a href="/work/opportunity-radar/index.html">Opportunity Radar</a></div>
+  <div><h3>This site</h3><a href="/index.html#work">All projects</a><a href="/index.html#need">Services</a><a href="/index.html#method">Method</a><a href="/index.html#faq">Questions</a></div>
+  <div><h3>Contact</h3><a href="/index.html#book">Book a call</a><a href="mailto:zakariafanzi3@gmail.com">zakariafanzi3@gmail.com</a><a href="https://www.linkedin.com/in/zakariae-fanzi/" rel="noopener" target="_blank">LinkedIn</a></div>
+  <p class="fine">Screens on this site show the projects with invented names and figures.</p>
+</div></footer>
+
+<dialog class="ask" id="ask" aria-labelledby="ask-title">
+  <button class="x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h2 id="ask-title">Write to me</h2>
+  <p class="sub" id="ask-lead"></p>
+  <form>
+    <label>About<select name="about"></select></label>
+    <div class="two"><label>Your name<input name="name" autocomplete="name"></label><label>Company <span>(optional)</span><input name="company" autocomplete="organization"></label></div>
+    <label>What takes too much time today?<textarea name="need" rows="3"></textarea></label>
+  </form>
+  <p class="send-label">Your email is ready. Send it with:</p>
+  <div class="send"><a class="btn dark" data-via="mail" href="#">My email app</a><a class="btn light" data-via="gmail" target="_blank" rel="noopener" href="#">Gmail</a><a class="btn light" data-via="outlook" target="_blank" rel="noopener" href="#">Outlook</a><button class="btn light" type="button" data-via="copy">Copy text</button></div>
+  <p class="fine" aria-live="polite" id="ask-status"></p>
+</dialog>
+<script type="application/json" id="data">{"email":"zakariafanzi3@gmail.com","cal":"zakariae-fanzi/30min","projects":[{"slug":"facetocr","title":"Invoices that type themselves in","name":"FacetOCR","demo":true},{"slug":"multimodal-rag","title":"Ask your files, see the page","name":"Private Multimodal RAG","demo":true},{"slug":"xguardlm","title":"Use AI without leaking names","name":"XGuardLM","demo":true},{"slug":"opportunity-radar","title":"Find clients before they ask","name":"Opportunity Radar","demo":true},{"slug":"vc-brain","title":"Check a pitch, claim by claim","name":"VC Brain","demo":true},{"slug":"cctv-optimizer","title":"Skip the hours where nothing moves","name":"CCTV Optimizer","demo":false},{"slug":"social-autopilot","title":"One message, a week of posts","name":"Social autopilot","demo":false},{"slug":"members-area","title":"A private space for your members","name":"Members area","demo":false},{"slug":"wildlife-vision-ops","title":"Thousands of photos, sorted","name":"Wildlife Vision Ops","demo":true},{"slug":"drone-listener","title":"Hear a drone before you see it","name":"Drone listener","demo":false},{"slug":"autonomous-car","title":"A small car that sees the road","name":"Autonomous car","demo":false},{"slug":"shepherd","title":"A robot that learned to herd","name":"ShepherdRL","demo":false}]}</script>
+<script src="/app.js?v=my3a232z" data-root="/" defer></script>
+</body>
 </html>

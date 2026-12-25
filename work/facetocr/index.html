@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoices that type themselves in | Zakariae Fanzi</title>
+<meta name="description" content="A service that reads invoices and returns the fields you need, ready for your software.">
+<meta name="author" content="Zakariae Fanzi">
+<link rel="canonical" href="https://fanzizakariae.github.io/work/facetocr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Invoices that type themselves in | Zakariae Fanzi">
+<meta property="og:description" content="A service that reads invoices and returns the fields you need, ready for your software.">
+<meta property="og:url" content="https://fanzizakariae.github.io/work/facetocr/">
+<meta property="og:image" content="https://fanzizakariae.github.io/media/shots/facetocr.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAFAFA">
+<link rel="icon" href="../../favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../../icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../../style.css?v=my3a232z">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="pill">
+  <a class="brand" href="../../index.html"><i>Z</i>Zakariae Fanzi</a>
+  <nav aria-label="Main"><a href="../../index.html#work">Projects</a><a href="../../index.html#need">Services</a><a href="../../index.html#method">Method</a><a href="../../index.html#about">About</a><a href="../../index.html#faq">Questions</a></nav>
+  <a class="btn dark small" href="../../index.html#book">Book a call</a>
+</div></header>
+<main id="main">
+
+<article class="case"><div class="wrap">
+  <p class="crumbs"><a href="../../index.html">Home</a><i>/</i><a href="../../index.html#work">Projects</a><i>/</i>FacetOCR</p>
+  <p class="label">FacetOCR <i></i> Document reading</p>
+  <h1>Invoices that type themselves in</h1>
+  <p class="lead">A service that reads invoices and returns the fields you need, ready for your software.</p>
+  <div class="acts"><a class="btn dark" href="../../index.html#book"><span class="dot"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14a1 1 0 011 1v12a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1zM4 10h16M8 3.500v4M16 3.500v4"/></svg></span>Book a free call</a><button class="btn light" type="button" data-ask="facetocr">Ask for the demo</button></div>
+  <div class="shot big" style="view-transition-name:shot-facetocr"><img src="../../media/shots/facetocr.webp" srcset="../../media/shots/facetocr-s.webp 900w, ../../media/shots/facetocr.webp 1800w" sizes="(max-width: 1200px) 94vw, 1160px" alt="FacetOCR: A service that reads invoices and returns the fields you need, ready for your software." width="1800" height="1125" fetchpriority="high" decoding="sync"><a class="play" href="../../media/films/facetocr.mp4" data-captions="../../media/films/facetocr.vtt" aria-label="Watch the film about FacetOCR, 22 seconds, with sound"><span class="watch"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.500l9 5.500-9 5.500z" fill="currentColor" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></svg></i>Watch the film<small>22 s</small></span></a></div>
+  <dl class="facts"><div><dt>In short</dt><dd>Works on PDFs and scanned paper</dd><dd>You choose which fields come back</dd><dd>The AI model runs locally</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, PaddleOCR, Llama 3, Ollama</dd></div><div><dt>Demo</dt><dd>Yes, on request</dd></div></dl>
+  <section class="line"><h2>Overview</h2><div><p>Invoices look simple until you receive them from fifty suppliers. The total is at the bottom, or on page two, or called “amount due”. The scan is crooked. The date is written three different ways. Ordinary text recognition gives you a page of words and leaves the real work, finding the right ones, to a person.</p><p>I built FacetOCR as a service that other software can call. You send a document and say which fields you want. It sends back those fields, and only those, in a fixed format your system can trust.</p></div></section>
+  <section class="line"><h2>How it works</h2><div><ol class="walk"><li><b>01</b><div><h3>Documents arrive as they are</h3><p>Different layouts, fonts and scan quality. Nothing has to be sorted or renamed first.</p></div></li><li><b>02</b><div><h3>Every page is read</h3><p>Text recognition finds the words and remembers where each one sits on the page. The position matters: a number next to “Total” means something else than a number next to “Tel”.</p></div></li><li><b>03</b><div><h3>The right fields are found</h3><p>Rules look for the supplier, invoice number, date and amount, and turn them into one consistent format.</p></div></li><li><b>04</b><div><h3>Mistakes are repaired</h3><p>Scans often confuse the letter O with a zero, or the letter I with a one. Known patterns are corrected. If a field is still missing, a language model reads the page again and proposes a value only if the text supports it.</p></div></li><li><b>05</b><div><h3>You get clean rows</h3><p>The result goes to a spreadsheet, an accounting tool or any other system.</p></div></li></ol></div></section>
+  <section class="line"><h2>Example</h2><div><div class="ios"><div class="in"><h3>You send</h3><pre>scan_0412.pdf
+fields: company_name, invoice_number, invoice_date, total_amount</pre></div><div class="out"><h3>You get back</h3><pre>company_name:   Northline Studio
+invoice_number: INV-2026-1048
+invoice_date:   2026-07-18
+total_amount:   3842.60</pre></div></div></div></section>
+  <section class="line"><h2>What backs it up</h2><div><ul class="arrows"><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Built at NEXOTEK in 2024, on the company's real invoices. The code and documents are theirs and stay private.</span></li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>The demo I can send you is an interactive reconstruction with invented invoices.</span></li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>On a call I can walk you through the design and every decision behind it.</span></li></ul></div></section>
+  <section class="line"><h2>Its limits</h2><div><ul class="arrows"><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Handwriting and very poor photos still need a person.</span></li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>A new type of document needs a few examples before it works well.</span></li></ul></div></section>
+</div></article>
+<section class="night cta"><div class="wrap"><div><p class="label">Need something like this?</p><h2>Let’s talk about your version.</h2><div class="acts"><a class="btn white" href="../../index.html#book">Book a free call</a><button class="btn ghost" type="button" data-ask="facetocr">Ask for the demo</button></div></div><div class="glass"><h3>To start, I would need</h3><ul class="ticks"><li><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.500 12.500l4 4 9-9.500"/></svg></span>10 to 20 typical documents</li><li><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.500 12.500l4 4 9-9.500"/></svg></span>The fields you need</li><li><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.500 12.500l4 4 9-9.500"/></svg></span>Where the data should end up</li></ul></div></div></section>
+<section class="work next"><div class="wrap"><h2>More projects</h2><div class="grid"><article class="card" data-group="office">
+    <a class="shot" href="../../work/multimodal-rag/index.html" tabindex="-1" aria-hidden="true" style="view-transition-name:shot-multimodal-rag"><img src="../../media/shots/multimodal-rag.webp" srcset="../../media/shots/multimodal-rag-s.webp 900w, ../../media/shots/multimodal-rag.webp 1800w" sizes="(max-width: 640px) 92vw, 570px" alt="" width="1800" height="1125" loading="lazy" decoding="async"></a>
+    <div class="card-head"><h3><a href="../../work/multimodal-rag/index.html">Ask your files, see the page</a></h3><span>AI assistant</span></div>
+    <p>The answer is somewhere in a contract, a policy or a photo on your phone. This assistant searches all of them at once. You ask in plain words and get a short answer with the file and page number, so you can check it in seconds. It can run entirely on your own computer.</p>
+    <div class="acts"><a class="go" href="../../work/multimodal-rag/index.html">Read the case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="quiet" type="button" data-ask="multimodal-rag">Ask for the demo</button></div>
+  </article><article class="card" data-group="office">
+    <a class="shot" href="../../work/xguardlm/index.html" tabindex="-1" aria-hidden="true" style="view-transition-name:shot-xguardlm"><img src="../../media/shots/xguardlm.webp" srcset="../../media/shots/xguardlm-s.webp 900w, ../../media/shots/xguardlm.webp 1800w" sizes="(max-width: 640px) 92vw, 570px" alt="" width="1800" height="1125" loading="lazy" decoding="async"></a>
+    <div class="card-head"><h3><a href="../../work/xguardlm/index.html">Use AI without leaking names</a></h3><span>AI privacy</span></div>
+    <p>People paste customer names, emails and addresses into chatbots every day. XGuardLM sits in between. It replaces private details with placeholders before the AI reads the message, then puts the real names back in the answer. Messages written to trick the AI are stopped at the door.</p>
+    <div class="acts"><a class="go" href="../../work/xguardlm/index.html">Read the case <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="quiet" type="button" data-ask="xguardlm">Ask for the demo</button></div>
+  </article></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div><p class="brand"><i>Z</i>Zakariae Fanzi</p><p>Independent AI engineer.</p></div>
+  <div><h3>Projects</h3><a href="../../work/facetocr/index.html">FacetOCR</a><a href="../../work/multimodal-rag/index.html">Private Multimodal RAG</a><a href="../../work/xguardlm/index.html">XGuardLM</a><a href="../../work/opportunity-radar/index.html">Opportunity Radar</a></div>
+  <div><h3>This site</h3><a href="../../index.html#work">All projects</a><a href="../../index.html#need">Services</a><a href="../../index.html#method">Method</a><a href="../../index.html#faq">Questions</a></div>
+  <div><h3>Contact</h3><a href="../../index.html#book">Book a call</a><a href="mailto:zakariafanzi3@gmail.com">zakariafanzi3@gmail.com</a><a href="https://www.linkedin.com/in/zakariae-fanzi/" rel="noopener" target="_blank">LinkedIn</a></div>
+  <p class="fine">Screens on this site show the projects with invented names and figures.</p>
+</div></footer>
+
+<dialog class="ask" id="ask" aria-labelledby="ask-title">
+  <button class="x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h2 id="ask-title">Write to me</h2>
+  <p class="sub" id="ask-lead"></p>
+  <form>
+    <label>About<select name="about"></select></label>
+    <div class="two"><label>Your name<input name="name" autocomplete="name"></label><label>Company <span>(optional)</span><input name="company" autocomplete="organization"></label></div>
+    <label>What takes too much time today?<textarea name="need" rows="3"></textarea></label>
+  </form>
+  <p class="send-label">Your email is ready. Send it with:</p>
+  <div class="send"><a class="btn dark" data-via="mail" href="#">My email app</a><a class="btn light" data-via="gmail" target="_blank" rel="noopener" href="#">Gmail</a><a class="btn light" data-via="outlook" target="_blank" rel="noopener" href="#">Outlook</a><button class="btn light" type="button" data-via="copy">Copy text</button></div>
+  <p class="fine" aria-live="polite" id="ask-status"></p>
+</dialog>
+<script type="application/json" id="data">{"email":"zakariafanzi3@gmail.com","cal":"zakariae-fanzi/30min","projects":[{"slug":"facetocr","title":"Invoices that type themselves in","name":"FacetOCR","demo":true},{"slug":"multimodal-rag","title":"Ask your files, see the page","name":"Private Multimodal RAG","demo":true},{"slug":"xguardlm","title":"Use AI without leaking names","name":"XGuardLM","demo":true},{"slug":"opportunity-radar","title":"Find clients before they ask","name":"Opportunity Radar","demo":true},{"slug":"vc-brain","title":"Check a pitch, claim by claim","name":"VC Brain","demo":true},{"slug":"cctv-optimizer","title":"Skip the hours where nothing moves","name":"CCTV Optimizer","demo":false},{"slug":"social-autopilot","title":"One message, a week of posts","name":"Social autopilot","demo":false},{"slug":"members-area","title":"A private space for your members","name":"Members area","demo":false},{"slug":"wildlife-vision-ops","title":"Thousands of photos, sorted","name":"Wildlife Vision Ops","demo":true},{"slug":"drone-listener","title":"Hear a drone before you see it","name":"Drone listener","demo":false},{"slug":"autonomous-car","title":"A small car that sees the road","name":"Autonomous car","demo":false},{"slug":"shepherd","title":"A robot that learned to herd","name":"ShepherdRL","demo":false}]}</script>
+<script src="../../app.js?v=my3a232z" data-root="../../" defer></script>
+</body>
+</html>
